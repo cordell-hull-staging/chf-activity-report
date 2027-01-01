@@ -309,7 +309,7 @@ function updateHeaderDisplay() {
 
   if (report.schoolYear) {
     const [startYear, endYear] = report.schoolYear.split('-');
-    yearDisplay.textContent = `School Year ${startYear} - ${endYear}`;
+    yearDisplay.textContent = `Fill in your ${startYear}–${endYear} School Year Report here.`;
   } else {
     yearDisplay.textContent = '';
   }
